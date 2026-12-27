@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "muterehberi",
+  "version": "${version}",
+  "name": "Mute Rehberi HUD",
+  "description": "Tek tusla acilip kapanan ceza ve sure rehberi.",
+  "authors": ["Yetkili"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.muterehberi.MuteRehberiClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
